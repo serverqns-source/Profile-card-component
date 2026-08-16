@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <link href="./src/output.css" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Profile card component</title>
+
+</head>
+<body class="relative min-h-screen w-full overflow-hidden bg-Blue-600 font-Kumbh-Sans grid place-content-center">
+
+  <!-- SVG Superior Izquierda -->
+  <img class="absolute pointer-events-none
+              w-[620px] top-[-250px] left-[-100px] 
+              sm:w-[1200px] sm:top-[-550px] sm:left-[-500px]" 
+       src="./images/bg-pattern-top.svg" 
+       alt="top pattern">
+  
+  <!-- SVG Inferior Derecha -->
+  <img class="absolute pointer-events-none
+              w-[620px] bottom-[-20px] right-[-150px] 
+              sm:w-[1200px] sm:bottom-[-750px] sm:right-[-450px]" 
+       src="./images/bg-pattern-bottom.svg" 
+       alt="bottom pattern">
+
+ <div class="relative z-10 flex justify-center">
+  <div class="w-[350px] bg-white rounded-[20px] overflow-hidden relative text-center">
+    <img src="./images/bg-pattern-card.svg" alt="background top">
+    <img class="rounded-full border-4 border-white absolute top-[86px] left-0 right-0 m-auto" src="./images/image-victor.jpg" alt="Victor image">
+    
+    <div class="p-6 pt-[66px]">
+      <h2 class="text-lg font-bold">Victor Crest <span class="font-normal text-Gray-500">26</span></h2>
+      <p class=" text-Gray-500"> London</p>
+    </div>
+
+   <hr class="text-Gray-500/50">
+  
+  <div class="flex justify-evenly py-6">
+    <div>
+      <p class="text-lg font-bold">80K</p>
+      <p class="text-xs text-Gray-500 tracking-widest">Followers</p>
+     </div>
+     <div>
+      <p class="text-lg font-bold">803K</p>
+      <p class="text-xs text-Gray-500 tracking-widest">Likes</p>
+     </div>
+     <div>
+      <p class="text-lg font-bold">1.4K</p>
+      <p class="text-xs text-Gray-500 tracking-widest">Photos</p>
+     </div>
+  </div>
+   
+  </div>
+ </div>
+
+  <footer class="py-6 text-lg font-bold">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">C. Romani C.</a>.
+  </footer>
+</body>
+</html>
